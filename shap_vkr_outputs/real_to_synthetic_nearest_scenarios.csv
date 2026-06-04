@@ -1,0 +1,5 @@
+dataset_name,nearest_distance,nearest_d_total,nearest_n,nearest_structure,nearest_rho,nearest_marginal,nearest_scale_profile,nearest_teacher
+wine_binary,0.6536936010833929,12,1200,toeplitz,0.7,gaussian,mild_logscale,linear_dense
+california_housing,1.5114815731336255,8,450,block,0.7,student_t,mild_logscale,threshold_piecewise
+breast_cancer_high_corr,1.5033958484233445,16,180,block,0.95,student_t,mild_logscale,rank_piecewise
+statlog_heart,0.5273776504004336,24,2500,hierarchical,0.5,student_t,real_tabular,cluster_interaction

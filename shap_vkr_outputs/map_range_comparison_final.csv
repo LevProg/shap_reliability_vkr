@@ -1,0 +1,4 @@
+metric,description,value
+raw_delta_percentile_range,диапазон сырого прогноза Delta_sem,0.15546874999999993
+delta_risk_range,диапазон итогового риска Delta_sem,0.3655835988467364
+final_practical_risk_range,диапазон итогового практического риска,0.25299467614217197

@@ -1,0 +1,5 @@
+dataset_name,n_rows,d_total,domain_matched_n,nearest_synthetic_d,nearest_synthetic_n
+wine_binary,178,13,178,12,180
+california_housing,2500,8,900,8,900
+breast_cancer_high_corr,569,30,569,32,569
+statlog_heart,270,13,180,12,180

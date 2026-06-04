@@ -1,0 +1,5 @@
+dataset_name,nearest_distance,nearest_d_total,nearest_n,nearest_structure,nearest_rho,nearest_marginal,nearest_scale_profile,nearest_teacher
+breast_cancer_high_corr,1.2929286002990168,16,180,block,0.95,student_t,mild_logscale,rank_piecewise
+california_housing,0.6607965444810376,12,180,banded,0.7,lognormal,wide_tabular,rank_piecewise
+statlog_heart,0.3942663094339258,12,180,banded,0.5,bounded_beta,real_tabular,additive_nonlinear
+wine_binary,0.599630500878386,12,1200,toeplitz,0.7,gaussian,mild_logscale,linear_dense

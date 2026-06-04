@@ -1,0 +1,5 @@
+dataset_name,domain_label,coverage_knn_score,coverage_risk,nearest_synthetic_distance,k_neighbors,n_coverage_features
+wine_binary,Wine,0.6772860321802417,0.8961748633879781,0.6536936010833928,5,54
+california_housing,California Housing,1.747082367459757,0.9921935987509758,1.511481573133625,5,54
+breast_cancer_high_corr,Breast Cancer,1.5812020081033142,0.990632318501171,1.5033958484233443,5,54
+statlog_heart,Statlog Heart,0.5588228055737015,0.8126463700234192,0.5273776504004337,5,54
